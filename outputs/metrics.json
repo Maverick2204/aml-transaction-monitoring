@@ -1,0 +1,51 @@
+{
+  "transactions": 5078345,
+  "laundering_transactions": 5177,
+  "account_days_monitored": 2315960,
+  "laundering_account_days": 7130,
+  "rule_alerts_total": 131631,
+  "rule_recall_of_laundering_account_days": 0.24193548387096775,
+  "train_alerts": 80104,
+  "test_alerts": 51527,
+  "test_true_alerts": 770,
+  "false_alerts_cut_in_top100_pct": 94.82758620689656,
+  "false_alerts_cut_at_80pct_recall_pct": 77.65353159851301,
+  "metrics_test_period": {
+    "rules_only": {
+      "precision@100": 0.42,
+      "precision@500": 0.112,
+      "precision@1000": 0.064,
+      "average_precision": 0.05682111364803118,
+      "alerts_for_80pct_recall": 34241,
+      "false_alerts_for_80pct_recall": 33625
+    },
+    "isolation_forest": {
+      "precision@100": 0.51,
+      "precision@500": 0.18,
+      "precision@1000": 0.122,
+      "average_precision": 0.11231104846989401,
+      "alerts_for_80pct_recall": 30513,
+      "false_alerts_for_80pct_recall": 29897
+    },
+    "lightgbm": {
+      "precision@100": 0.97,
+      "precision@500": 0.474,
+      "precision@1000": 0.288,
+      "average_precision": 0.3714699182250489,
+      "alerts_for_80pct_recall": 8130,
+      "false_alerts_for_80pct_recall": 7514
+    }
+  },
+  "lightgbm_top_features_by_gain": {
+    "ach_share": 24191.8,
+    "max_usd": 9904.8,
+    "in_usd": 8706.2,
+    "g_hop2_in_usd": 8659.8,
+    "g_in_deg": 6528.8,
+    "n_currencies": 6311.5,
+    "g_hop2_in": 5095.8,
+    "g_hop2_out": 4485.8,
+    "struct_n": 4416.3,
+    "g_hop2_out_usd": 4240.6
+  }
+}
